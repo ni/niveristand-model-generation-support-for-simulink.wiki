@@ -1,4 +1,4 @@
-## Known Limitations
+
 Certain MathWorks Simulink® functionality is disabled while building
 VeriStand models.
 
