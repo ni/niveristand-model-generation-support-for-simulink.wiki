@@ -1,4 +1,4 @@
-
+## External Mode
 External mode simulation establishes a communication channel between
 Simulink on your model development computer (host) and the model running
 on NI hardware (target). This enables you to visualize signals and tune
