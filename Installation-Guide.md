@@ -1,4 +1,4 @@
-## Installation Guide
+
 Before you begin, install the [supported versions of MathWorks
 MATLAB®](./Compatibility-Considerations),
 [Simulink®](https://www.mathworks.com/products/simulink.html), [MATLAB®
