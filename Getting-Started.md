@@ -20,11 +20,12 @@ Simulink](./Compatibility-Considerations).
 
 5.  Under **Hardware Implementation** set the compatible device type and
     device vendor.
-6.  **(Optional)** Enable External Mode. Refer to [External
+6.  **(Optional)** Enable Signals to be exported. Under **Code Generation** » **Interface** enable the **Signals** checkbox and designate the required signals on the block diagram as **Test Point**.
+7.  **(Optional)** Enable External Mode. Refer to [External
     Mode](./External-Mode) section for more details
-7.  **(Optional)** Update other model configuration settings.
-8.  Click **OK**.
-9.  Build the model.
+8.  **(Optional)** Update other model configuration settings.
+9.  Click **OK**.
+10.  Build the model.
 
 Once built, the `.vsmodel` file will appear in the code generation
 folder. This model can be imported into a VeriStand system definition
