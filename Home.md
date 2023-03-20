@@ -15,6 +15,7 @@ Generation Support.
 | [Get Started](./Getting-Started) | Contains starter information on VeriStand Model Generation Support. |
 | [External Mode](./External-Mode) | Provides information on external mode support. |
 | [Compatibility Considerations](./Compatibility-Considerations) |  Provides information on supported application versions. |
+| [Release Notes](https://github.com/ni/niveristand-model-generation-support-for-simulink/releases/tag/v23.3.0) | Provides information on a specific VeriStand Model Generation Support version, such as known issues, bug fixes, and behavior changes.|
 | [Installation](./Installation-Guide) | Describes how to install VeriStand Model Generation Support. |
 | [Known Limitations](./Known-Limitations) | Presents the limitations of VeriStand Model Generation Support. |
 
