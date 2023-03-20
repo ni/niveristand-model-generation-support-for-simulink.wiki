@@ -22,7 +22,7 @@ Simulink](./Compatibility-Considerations).
     device vendor.
 6.  **(Optional)** Enable Signals to be exported. Under **Code Generation** » **Interface** enable the **Signals** checkbox and designate the required signals on the block diagram as **Test Point**.
 7.  **(Optional)** Enable External Mode. Refer to [External
-    Mode](./External-Mode) section for more details
+    Mode](./External-Mode) section for more details.
 8.  **(Optional)** Update other model configuration settings.
 9.  Click **OK**.
 10.  Build the model.
