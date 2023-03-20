@@ -63,6 +63,10 @@ The **Nonreusable function** option is enforced.\
 \
 The **Single output/update function** option is disabled and greyed out.
 
+## Signals
+
+Enabling bus type signals is not supported.
+
 ## Hardware Implementation
 
 The **Support long long** option must be enabled. If disabled, an error
