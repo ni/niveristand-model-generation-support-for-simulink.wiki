@@ -31,7 +31,7 @@ Windows/NI Linux Real-Time systems can also be connected from Simulink.
 -  Determine the port number by examining the ExternalMode/Port
     parameter in VeriStand.
 
-![import_external_mode](https://user-images.githubusercontent.com/126161372/222655198-02fddcf6-b128-4fe6-8e21-946397d3c6aa.png)
+![](https://user-images.githubusercontent.com/126161372/222655198-02fddcf6-b128-4fe6-8e21-946397d3c6aa.png)
 
 **Note:** When deploying a model compiled with external mode, VeriStand opens a controller port in the dynamic range of 1025 to 65536.
 
