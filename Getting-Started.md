@@ -1,5 +1,5 @@
 
-Use [VeriStand Model Generation Support](./home) to create VeriStand
+Use [VeriStand Model Generation Support](./Home) to create VeriStand
 compatible models within the MathWorks Simulink® environment.
 
 Before you begin, [install all required software](./Installation-Guide) and
