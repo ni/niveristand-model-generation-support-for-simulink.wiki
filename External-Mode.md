@@ -17,7 +17,7 @@ or [External Mode Simulation with XCP
 Communication.](https://www.mathworks.com/help/ecoder/ug/external-mode-simulation-with-xcp-communication.html)
 
 
-![external_mode_setting](https://user-images.githubusercontent.com/126161372/222654896-3e23f953-8fc9-4f26-ae29-78a01daa0b8f.png)
+![](https://user-images.githubusercontent.com/126161372/222654896-3e23f953-8fc9-4f26-ae29-78a01daa0b8f.png)
 
 **Note:** The parameter name ExternalMode/Port is reserved. Do not use
 this name in your model.
