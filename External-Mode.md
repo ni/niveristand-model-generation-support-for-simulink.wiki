@@ -17,7 +17,7 @@ or [External Mode Simulation with XCP
 Communication.](https://www.mathworks.com/help/ecoder/ug/external-mode-simulation-with-xcp-communication.html)
 
 
-![external_mode_setting.png](https://user-images.githubusercontent.com/126161372/222654896-3e23f953-8fc9-4f26-ae29-78a01daa0b8f.png)
+![external_mode_setting](https://user-images.githubusercontent.com/126161372/222654896-3e23f953-8fc9-4f26-ae29-78a01daa0b8f.png)
 
 **Note:** The parameter name ExternalMode/Port is reserved. Do not use
 this name in your model.
@@ -31,7 +31,7 @@ Windows/NI Linux Real-Time systems can also be connected from Simulink.
 -  Determine the port number by examining the ExternalMode/Port
     parameter in VeriStand.
 
-![import_external_mode.png](https://user-images.githubusercontent.com/126161372/222655198-02fddcf6-b128-4fe6-8e21-946397d3c6aa.png)
+![import_external_mode](https://user-images.githubusercontent.com/126161372/222655198-02fddcf6-b128-4fe6-8e21-946397d3c6aa.png)
 
 **Note:** When deploying a model compiled with external mode, VeriStand opens a controller port in the dynamic range of 1025 to 65536.
 
