@@ -7,8 +7,8 @@ following Application Versions.
 
   |Version     |  Release Name |  Release Date     |
   |----------- | ------------- | ----------------- |
-  |MATLAB 9.16 | R2024a        | March 20, 2024    |
-  |MATLAB 9.15 | R2023b        | November 2, 2023  |
+  |MATLAB 24.1 | R2024a        | March 20, 2024    |
+  |MATLAB 23.2 | R2023b        | September 13, 2023|
   |MATLAB 9.14 | R2023a        | March 16, 2023    |
   |MATLAB 9.13 | R2022b        | September 14, 2022|
   |MATLAB 9.12 | R2022a        | March 15, 2022    |
